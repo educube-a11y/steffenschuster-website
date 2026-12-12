@@ -495,6 +495,33 @@ export default function DatenschutzPage() {
               </P>
             </Sub>
 
+            <div id="malvorlagen" />
+            <Sub title="Malvorlagen und E-Mails zu Clara & Äffchen">
+              <P>
+                Wenn Sie Malvorlagen anfordern, speichern wir Ihre E-Mail-Adresse, Ihren
+                Vornamen (freiwillig), das gewählte Motiv, die Zeitpunkte von Anmeldung und
+                Bestätigung sowie den Wortlaut Ihrer Einwilligung. Wir nutzen die Adresse, um
+                Ihnen die Malvorlagen zugänglich zu machen und gelegentlich über Clara &
+                Äffchen zu informieren.
+              </P>
+              <P>
+                Die Anmeldung wird erst wirksam, wenn Sie den Link in unserer Bestätigungsmail
+                öffnen (Double-Opt-in). Unbestätigte Anmeldungen löschen wir nach sieben Tagen.
+                Zum Schutz vor Missbrauch speichern wir für höchstens wenige Stunden eine
+                Prüfsumme der IP-Adresse und der E-Mail-Adresse.
+              </P>
+              <P>
+                Bestätigte Adressen liegen kurz bei unserem Hoster Netlify und danach auf einem
+                eigenen Server in Deutschland. Die Mails verschicken wir über die IONOS SE,
+                Montabaur. Eine Weitergabe an andere findet nicht statt.
+              </P>
+              <P>
+                Rechtsgrundlage ist Ihre Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Sie können
+                sie jederzeit über den Abmeldelink in jeder Mail oder formlos per E-Mail
+                widerrufen. Der Nachweis der Einwilligung beruht auf Art. 6 Abs. 1 lit. f DSGVO.
+              </P>
+            </Sub>
+
             <Sub title="Lokale Speicherung: Theme-Einstellung (localStorage)">
               <P>
                 Um Ihre bevorzugte Darstellung dieser Website (helles oder
@@ -717,6 +744,7 @@ export default function DatenschutzPage() {
               {[
                 ["Server-Logfiles", "Maximal 30 Tage, danach automatisch gelöscht"],
                 ["E-Mail-Kontaktdaten", "Bis zum Abschluss der Anfrage; bei laufender Geschäftsbeziehung gemäß gesetzlicher Aufbewahrungspflichten (i.d.R. 6–10 Jahre)"],
+                ["E-Mail-Adresse (Malvorlagen)", "Bis zum Widerruf; unbestätigte Anmeldungen sieben Tage"],
                 ["localStorage (Theme)", "Auf Ihrem Gerät; wird nicht übertragen; jederzeit löschbar"],
               ].map(([type, duration]) => (
                 <div

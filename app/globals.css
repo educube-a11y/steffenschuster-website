@@ -295,6 +295,8 @@ html.has-custom-cursor * {
     align-items: stretch !important;
     gap: 16px !important;
   }
+  /* In der Spalte wäre die Basisbreite von 300px sonst eine Höhe */
+  .cookie-banner-inner > div:first-child { flex: none !important; }
   .cookie-banner-buttons {
     display: flex !important;
     gap: 10px !important;
