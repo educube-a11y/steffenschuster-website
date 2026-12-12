@@ -7,7 +7,7 @@ import "./malvorlagen.css";
 export const metadata: Metadata = {
   title: "Malvorlagen von Clara & Äffchen — Steffen Schuster",
   description: "Zwei Ausmalbilder von Clara und Äffchen zum Ausdrucken, kostenlos per E-Mail.",
-  alternates: { canonical: "https://www.steffenschuster.de/malvorlagen" },
+  alternates: { canonical: "https://steffenschuster.de/malvorlagen" },
   openGraph: { title: "Malvorlagen von Clara & Äffchen", description: "Zwei Ausmalbilder zum Ausdrucken, kostenlos per E-Mail.", images: ["/buecher/clara-und-aeffchen/og-clara-und-aeffchen.jpg"] },
 };
 
