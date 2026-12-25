@@ -6,9 +6,9 @@ import "./malvorlagen.css";
 
 export const metadata: Metadata = {
   title: "Malvorlagen von Clara & Äffchen — Steffen Schuster",
-  description: "Zwei Ausmalbilder von Clara und Äffchen zum Ausdrucken, kostenlos per E-Mail.",
+  description: "Fünf Ausmalbilder von Clara und Äffchen zum Ausdrucken, kostenlos per E-Mail.",
   alternates: { canonical: "https://steffenschuster.de/malvorlagen" },
-  openGraph: { title: "Malvorlagen von Clara & Äffchen", description: "Zwei Ausmalbilder zum Ausdrucken, kostenlos per E-Mail.", images: ["/buecher/clara-und-aeffchen/og-clara-und-aeffchen.jpg"] },
+  openGraph: { title: "Malvorlagen von Clara & Äffchen", description: "Fünf Ausmalbilder zum Ausdrucken, kostenlos per E-Mail.", images: ["/buecher/clara-und-aeffchen/og-clara-und-aeffchen.jpg"] },
 };
 
 export default function MalvorlagenPage() {
@@ -17,7 +17,7 @@ export default function MalvorlagenPage() {
       <Nav />
       <main>
         <h1>Stifte raus, Clara und Äffchen warten</h1>
-        <p>Zwei Ausmalbilder zum Ausdrucken, kostenlos. Such mit deinem Kind aus, womit ihr anfangt. Ihr bekommt beide.</p>
+        <p>Fünf Ausmalbilder zum Ausdrucken, kostenlos. Such mit deinem Kind aus, womit ihr anfangt. Ihr bekommt alle fünf.</p>
         <Anmeldung motive={MOTIVE.map((m) => ({ ...m }))} einwilligung={EINWILLIGUNG} />
       </main>
     </div>
