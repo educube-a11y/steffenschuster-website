@@ -89,7 +89,7 @@ export default function Home() {
     "@type": "Person",
     name: "Steffen Schuster",
     jobTitle: "Pädagoge und KI-Berater",
-    url: "https://www.steffenschuster.de",
+    url: "https://steffenschuster.de",
     email: "info@steffenschuster.de",
     address: {
       "@type": "PostalAddress",
@@ -123,7 +123,7 @@ export default function Home() {
     name: "Steffen Schuster — KI-Beratung & Bildung",
     description:
       "KI-Training, Lernumgebungen, Facilitation und Organisationsentwicklung für Unternehmen und Bildungseinrichtungen.",
-    url: "https://www.steffenschuster.de",
+    url: "https://steffenschuster.de",
     email: "info@steffenschuster.de",
     address: {
       "@type": "PostalAddress",

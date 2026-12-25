@@ -15,16 +15,16 @@ const PURPLE = "#7d3893";
 const TEAL = "#03a099";
 const ORANGE = "#e37c13";
 
-const SITE_URL = "https://www.steffenschuster.de";
+const SITE_URL = "https://steffenschuster.de";
 const PAGE_URL = `${SITE_URL}/buecher/zfa-arbeitsbuch`;
 const AMAZON_URL = "https://www.amazon.de/ZFA-Arbeitsbuch-Bundle-Band/dp/3910544037";
 const NORA_KI_URL = "https://nora-ki.de";
 const PODCAST_URL = "https://open.spotify.com/show/2PpODDEvzNqWP1Y7sdbjjY";
 
 export const metadata: Metadata = {
-  title: "#ZFA Arbeitsbuch – Die crossmediale ZFA-Ausbildungsreihe + lina-zfa",
+  title: "#ZFA Arbeitsbuch – Arbeitsbuchreihe für die ZFA-Ausbildung",
   description:
-    "#ZFA Arbeitsbuch: die dreibändige Arbeitsbuch-Reihe für die Ausbildung zur Zahnmedizinischen Fachangestellten (Lernfelder 01–13), ausgezeichnet mit der Comenius EduMedia Medaille 2021 — als analoge Ergänzung zum KI-Lerncoach lina-zfa auf nora-ki.de. Von Steffen Schuster als Autor und Herausgeber im Autorinnen-Team.",
+    "Drei Arbeitsbücher für die ZFA-Ausbildung (Lernfelder 01–13), ausgezeichnet mit der Comenius EduMedia Medaille 2021. Ergänzt den KI-Lerncoach lina-zfa.",
   keywords: [
     "#ZFA Arbeitsbuch",
     "ZFA Ausbildung",

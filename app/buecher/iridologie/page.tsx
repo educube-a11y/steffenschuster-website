@@ -10,14 +10,14 @@ const INK = "#2f4538";
 const GOLD = "#b68d40";
 const PAPER = "#f7f5ef";
 const SOFT = "#eee9dc";
-const SITE_URL = "https://www.steffenschuster.de";
+const SITE_URL = "https://steffenschuster.de";
 const PAGE_URL = `${SITE_URL}/buecher/iridologie`;
 const AMAZON_URL = "https://www.amazon.de/Iridologie-Interpretation-Zeichen-Vistara-Haiduk-Kaplan/dp/3910544088";
 
 export const metadata: Metadata = {
   title: "Iridologie – Interpretation der Zeichen des Auges | Fachbuch",
   description:
-    "Iridologie – Interpretation der Zeichen des Auges: Fachbuch von Vistara Haiduk-Kaplan und Steffen Schuster (Co-Autor) über Konstitutionstypen, Irisdeutung und Selbstbeobachtung. Hardcover, 206 Seiten, erhältlich bei Amazon.",
+    "Fachbuch von Vistara Haiduk-Kaplan und Steffen Schuster (Co-Autor) über Konstitutionstypen und Irisdeutung. Hardcover, 206 Seiten, bei Amazon.",
   keywords: [
     "Iridologie",
     "Irisdiagnose",

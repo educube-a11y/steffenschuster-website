@@ -10,13 +10,13 @@ const INK = "#244f59";
 const WARM = "#c76b42";
 const PAPER = "#fffaf0";
 const SOFT = "#eaf3f5";
-const SITE_URL = "https://www.steffenschuster.de";
+const SITE_URL = "https://steffenschuster.de";
 const PAGE_URL = `${SITE_URL}/buecher/clara-und-aeffchen`;
 
 export const metadata: Metadata = {
-  title: "Clara & Äffchen — Kinderbuchreihe über Trennung & zwei Zuhause | Steffen Schuster",
+  title: "Clara & Äffchen – Kinderbücher über Trennung & zwei Zuhause",
   description:
-    "Clara & Äffchen: eine warmherzige 14-teilige Kinderbuchreihe über das Aufwachsen zwischen zwei Elternhäusern. 5 Bände erhältlich, ab 5 Jahren, exklusiv bei Amazon. Jetzt entdecken.",
+    "Warmherzige Kinderbuchreihe über das Aufwachsen zwischen zwei Elternhäusern. 5 von 14 Bänden erhältlich, ab 5 Jahren, exklusiv bei Amazon.",
   keywords: [
     "Clara und Äffchen",
     "Kinderbuch Trennung Eltern",
