@@ -32,7 +32,7 @@ export function Anmeldung({ motive, einwilligung }: { motive: { id: string; name
       <div role="status" style={{ marginTop: 40 }}>
         <h2>Schau in dein Postfach</h2>
         <p>
-          Wir haben eine Mail an <strong>{email}</strong> geschickt. Klick auf den Link darin, dann öffnen sich beide Malvorlagen. Nichts da? Dann sieh bitte im Spam-Ordner nach.
+          Wir haben eine Mail an <strong>{email}</strong> geschickt. Klick auf den Link darin, dann öffnen sich alle Malvorlagen. Nichts da? Dann sieh bitte im Spam-Ordner nach.
         </p>
       </div>
     );

@@ -46,8 +46,8 @@ export function Bestaetigung({ t, motive }: { t: string; motive: { id: string; n
   return (
     <>
       <h1>Viel Spaß beim Malen</h1>
-      <p>{stand === "neu" ? "Danke, deine Adresse ist bestätigt. Hier sind eure beiden Bilder im Format A4." : "Dieser Link wurde schon benutzt oder ist älter als sieben Tage. Eure Bilder bekommt ihr trotzdem."}</p>
-      <div className="mv-motive" style={{ maxWidth: 620, margin: "32px 0 48px" }}>
+      <p>{stand === "neu" ? "Danke, deine Adresse ist bestätigt. Hier sind eure fünf Bilder im Format A4." : "Dieser Link wurde schon benutzt oder ist älter als sieben Tage. Eure Bilder bekommt ihr trotzdem."}</p>
+      <div className="mv-motive mv-laden" style={{ maxWidth: 820, margin: "32px 0 48px" }}>
         {motive.map((m) => (
           <a key={m.id} href={`/malvorlagen/${m.datei}.pdf`} download className="mv-motiv">
             {/* eslint-disable-next-line @next/next/no-img-element */}

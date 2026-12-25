@@ -7,7 +7,7 @@
 .mv-raster { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 56px; align-items: start; margin-top: 36px; }
 .mv fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
 .mv legend { font-size: 16px; font-weight: 700; margin-bottom: 14px; padding: 0; }
-.mv-motive { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.mv-motive { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
 .mv-motiv { display: block; cursor: pointer; font-weight: 600; font-size: 16px; text-align: center; }
 .mv-motiv input { position: absolute; opacity: 0; }
 .mv-motiv img { width: 100%; height: auto; display: block; background: #fff; border-radius: 10px; outline: 2px solid #d9e4e3; margin-bottom: 10px; transition: outline-color 0.2s; }
@@ -26,3 +26,4 @@
 .mv-topf { position: absolute; left: -9999px; }
 .mv .klein { font-size: 14px; }
 @media (max-width: 800px) { .mv-raster { grid-template-columns: minmax(0, 1fr); gap: 36px; } .mv main { padding-top: 110px; } }
+@media (max-width: 560px) { .mv-motive { gap: 12px; } .mv-motive .mv-motiv { font-size: 14px; } .mv-motive.mv-laden { grid-template-columns: repeat(2, minmax(0, 1fr)); } .mv-motive.mv-laden .mv-motiv { font-size: 16px; } }
