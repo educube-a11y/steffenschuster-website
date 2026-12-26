@@ -10,7 +10,7 @@ const INK = "#1f3a5f";
 const RED = "#d6293f";
 const PAPER = "#fffaf6";
 const SOFT = "#eaf2fb";
-const SITE_URL = "https://www.steffenschuster.de";
+const SITE_URL = "https://steffenschuster.de";
 const PAGE_URL = `${SITE_URL}/buecher/frieda-malbuch`;
 const AMAZON_URL = "https://www.amazon.de/dp/3910544053";
 const YT_ID = "f66p54LOXd4";
@@ -18,7 +18,7 @@ const YT_ID = "f66p54LOXd4";
 export const metadata: Metadata = {
   title: "Friedas fröhliches Abenteuer in der Zahnarztpraxis | Malbuch",
   description:
-    "Friedas fröhliches Abenteuer in der Zahnarztpraxis: ein Malbuch mit Geschichte von Steffen Schuster — zum Malen, Anhören und Lesen. Erster Band der Frieda-Malbuchserie, erhältlich bei Amazon.",
+    "Malbuch mit Geschichte von Steffen Schuster: zum Malen, Anhören und Lesen. Erster Band der Frieda-Malbuchserie, erhältlich bei Amazon.",
   keywords: [
     "Friedas fröhliches Abenteuer in der Zahnarztpraxis",
     "Malbuch Zahnarztpraxis Kinder",

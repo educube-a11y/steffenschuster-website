@@ -55,6 +55,36 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://steffenschuster.de/buecher/clara-und-aeffchen</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://steffenschuster.de/buecher/zfa-arbeitsbuch</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://steffenschuster.de/buecher/frieda-malbuch</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://steffenschuster.de/buecher/iridologie</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://steffenschuster.de/malvorlagen</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://steffenschuster.de/impressum</loc>
     <lastmod>2026-06-23</lastmod>
     <changefreq>yearly</changefreq>

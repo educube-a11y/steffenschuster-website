@@ -14,7 +14,7 @@ const GOLD = "#b68d40";
 const IRIS_INK = "#2f4538";
 const ZFA_NAVY = "#213e70";
 const ZFA_ACCENT = "#e0781a";
-const SITE_URL = "https://www.steffenschuster.de";
+const SITE_URL = "https://steffenschuster.de";
 
 export const metadata: Metadata = {
   title: "Steffen Schuster als Autor — Clara & Äffchen, Iridologie & mehr",
