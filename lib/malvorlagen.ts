@@ -14,6 +14,9 @@ export const EINWILLIGUNG =
 export const MOTIVE = [
   { id: "rucksack", name: "Rucksack packen", datei: "clara-rucksack" },
   { id: "fenster", name: "Fensterplatz", datei: "clara-fenster" },
+  { id: "tisch", name: "Am Tisch", datei: "clara-tisch" },
+  { id: "sessel", name: "Kuscheln im Sessel", datei: "clara-sessel" },
+  { id: "kalender", name: "Die zwei Kalender", datei: "clara-kalender" },
 ] as const;
 
 /** So lange gilt der Link in der Mail. */
