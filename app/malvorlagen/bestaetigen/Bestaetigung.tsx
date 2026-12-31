@@ -21,7 +21,7 @@ export function Bestaetigung({ t, motive }: { t: string; motive: { id: string; n
     if (los.current) return; // React ruft Effekte in der Entwicklung doppelt auf
     los.current = true;
     void senden();
-  }); // eslint-disable-line react-hooks/exhaustive-deps
+  });
 
   if (stand === "laedt") return <p role="status">Einen Moment, die Malvorlagen werden geholt …</p>;
   if (stand === "fehler")

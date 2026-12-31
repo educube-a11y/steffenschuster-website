@@ -379,7 +379,7 @@ export default function KiImUnterrichtPage() {
               >
                 „Der Unterschied zwischen Scheitern und Bestehen liegt oft
                 nicht am Können, sondern an der richtigen Unterstützung zum
-                richtigen Zeitpunkt."
+                richtigen Zeitpunkt.&quot;
               </p>
               <cite
                 style={{
@@ -687,7 +687,7 @@ export default function KiImUnterrichtPage() {
               <p>
                 Ich entwickle seit 2006 Lernumgebungen. Ich habe erlebt, wie
                 digitale Tafeln kamen und wieder in Schränken verschwanden. Ich
-                habe erlebt, wie Tablets das Lernen „revolutionieren" sollten —
+                habe erlebt, wie Tablets das Lernen „revolutionieren&quot; sollten —
                 und dann vor allem für YouTube genutzt wurden.
               </p>
               <p>

@@ -382,7 +382,7 @@ export default function Home() {
             <div className="award-panorama-overlay" style={{ position: "absolute", inset: 0, padding: "48px 56px", display: "flex", flexDirection: "column", justifyContent: "flex-end" }}>
               <div style={{ fontFamily: "var(--font-jetbrains), monospace", fontSize: 12, color: ACCENT, letterSpacing: "2px", marginBottom: 12 }}>eLearning Award 2019</div>
               <p style={{ fontFamily: "var(--font-cormorant), serif", fontSize: "clamp(22px, 3vw, 36px)", color: "#fff", margin: 0, lineHeight: 1.2, maxWidth: "40ch" }}>
-                „next:classroom Cross Media eLearning" — Projekt des Jahres, Platz 2
+                „next:classroom Cross Media eLearning&quot; — Projekt des Jahres, Platz 2
               </p>
             </div>
           </div>
