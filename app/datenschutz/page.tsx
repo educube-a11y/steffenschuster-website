@@ -339,8 +339,8 @@ export default function DatenschutzPage() {
                 Diese Seite nutzt aus Sicherheitsgründen und zum Schutz der
                 Übertragung vertraulicher Inhalte eine SSL- bzw.
                 TLS-Verschlüsselung. Eine verschlüsselte Verbindung erkennen
-                Sie daran, dass die Adresszeile des Browsers von „http://" auf
-                „https://" wechselt und an dem Schloss-Symbol in der
+                Sie daran, dass die Adresszeile des Browsers von „http://&quot; auf
+                „https://&quot; wechselt und an dem Schloss-Symbol in der
                 Browserzeile. Wenn die SSL- bzw. TLS-Verschlüsselung aktiviert
                 ist, können die Daten, die Sie an uns übermitteln, nicht von
                 Dritten mitgelesen werden.
@@ -576,7 +576,7 @@ export default function DatenschutzPage() {
               <P>
                 <strong>Widerruf:</strong> Sie können Ihre Einwilligung jederzeit
                 widerrufen, indem Sie den Eintrag <code>cookie-consent</code> in den
-                Browser-Einstellungen unter „Website-Daten" / „localStorage" löschen.
+                Browser-Einstellungen unter „Website-Daten&quot; / „localStorage&quot; löschen.
                 Der Cookie-Banner erscheint daraufhin beim nächsten Besuch erneut.
               </P>
             </Sub>

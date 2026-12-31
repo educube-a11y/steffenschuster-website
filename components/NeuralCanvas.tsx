@@ -40,7 +40,7 @@ function NeuralCanvasInner() {
     const h = canvas.height;
     const nodes = initNodes(w, h);
     let rafId: number;
-    let startTime = performance.now();
+    const startTime = performance.now();
 
     const tick = (now: number) => {
       const t = (now - startTime) * MOVE_SPEED;
